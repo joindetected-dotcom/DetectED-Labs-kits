@@ -44,3 +44,5 @@ MIT — see `LICENSE`. Hardware designs are released under CERN-OHL-S v2 in the 
 ## Contributing
 
 See `shared/CONTRIBUTING.md`.
+<img width="1784" height="581" alt="05_training_curves" src="https://github.com/user-attachments/assets/70d60980-b5bb-4da9-bd3d-e8c3ee716abe" />
+
