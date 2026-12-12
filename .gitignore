@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.DS_Store
+*.tflite
+*.keras
+*.h5
+*.pb
+venv/
+.env
+kaggle/
+*.db
+crash_log.txt
+health_passport.json
+tracked_lesions/
