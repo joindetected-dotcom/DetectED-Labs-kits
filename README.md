@@ -27,7 +27,7 @@ Students assemble a Raspberry Pi device with a camera, 5" touchscreen, and three
 
 ## Why these kits exist
 
-DetectED Labs is a youth-led nonprofit. The original NOMA AI prototype earned Gold at the Calgary Youth Science Fair, Silver at the Canada-Wide Science Fair, and an Outstanding Award at CAYIA. It was validated on ex-vivo tissue and published as a [Kaggle bias report](https://www.kaggle.com/) (87% dark-skin accuracy, 2% bias gap).
+DetectED Labs is a youth-led nonprofit. The original NOMA AI prototype earned Gold at the Calgary Youth Science Fair, Silver at the Canada-Wide Science Fair, and an Outstanding Award at CAYIA. It was validated on ex-vivo tissue and published as a [Kaggle bias report](https://www.kaggle.com/writeups/anieetorudofia/noma-ai-bias-report) (87% dark-skin accuracy, 2% bias gap).
 
 We're turning that research into something classrooms can actually use.
 
