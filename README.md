@@ -11,6 +11,7 @@ Open-source hardware, software, and curriculum for the **NOMA AI** and **Foundat
 | `shared/` | AI companion config and contributor docs |
 
 ## The NOMA AI kit
+<img width="1448" height="1086" alt="NOMA AI Health Kit Unboxed" src="https://github.com/user-attachments/assets/a8aa3829-1866-4dec-9f5b-e666fd2dab05" />
 
 Students assemble a Raspberry Pi device with a camera, 5" touchscreen, and three LEDs, then run a 5-class TFLite model (Normal, Melanoma, Basal Cell Carcinoma, Vitiligo, Eczema). They see:
 - The AI prediction + confidence
@@ -20,10 +21,15 @@ Students assemble a Raspberry Pi device with a camera, 5" touchscreen, and three
 - Longitudinal tracking via ORB lesion matching
 
 **Important:** This is an educational tool, not a medical device. It is designed to teach students how AI, bias, and explainability work in health contexts.
+<img width="4032" height="3024" alt="IMG_9813" src="https://github.com/user-attachments/assets/3bb6bbb7-4af8-4f1a-8fd4-e95904753871" />
+
 
 ## The FoDD kit
+<img width="1448" height="1086" alt="Disease Detection Kit with micro_bit" src="https://github.com/user-attachments/assets/7ced81ad-5c0e-488b-bb25-73af82e24760" />
 
 5 sensors (temperature, sound, UV, moisture, motion), 3 difficulty levels each, plugged into a micro:bit. Students build a cardboard enclosure and explore how sensors detect health signals. No coding required — the micro:bits ship pre-flashed.
+<img width="4032" height="3024" alt="IMG_0229" src="https://github.com/user-attachments/assets/8c063609-ddc5-484a-a08b-b090dba71a63" />
+
 
 ## Why these kits exist
 
