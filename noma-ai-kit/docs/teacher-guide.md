@@ -1,4 +1,7 @@
 # Teacher Guide — NOMA AI Kit
+<img width="1545" height="1999" alt="1" src="https://github.com/user-attachments/assets/f80ae6c1-a2ac-44e8-a5d9-ea8e3d6d1377" />
+<img width="1545" height="1999" alt="2" src="https://github.com/user-attachments/assets/c410c056-380a-4a63-b56f-42538517c73d" />
+<img width="1545" height="1999" alt="3" src="https://github.com/user-attachments/assets/b14fa9c3-5e8d-4a5d-9371-ce715fbb1a96" />
 
 ## Learning objectives
 
